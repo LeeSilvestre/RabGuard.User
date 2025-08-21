@@ -1,0 +1,6 @@
+{
+  "appId": "com.rabguard.app",
+  "appName": "RabGuard",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

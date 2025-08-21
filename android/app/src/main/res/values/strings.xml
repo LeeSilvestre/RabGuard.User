@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RabGuard</string>
+    <string name="title_activity_main">RabGuard</string>
+    <string name="package_name">com.rabguard.app</string>
+    <string name="custom_url_scheme">com.rabguard.app</string>
+</resources>
